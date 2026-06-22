@@ -5,7 +5,7 @@
 	"workspaceFolder": "/workspace/api",
 	"forwardPorts": [8080, 8081, 5050],
 	"features": {
-	  "ghcr.io/devcontainers/features/docker-in-docker:2": {}
+	  "ghcr.io/devcontainers/features/docker-in-docker:3": {}
 	},
 	"customizations": {
 	  "vscode": {
